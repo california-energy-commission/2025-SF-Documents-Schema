@@ -1643,7 +1643,7 @@ Doors with greater than or equal to 25 percent glazing are considered glazed doo
                           <xsd:element name="K06_EfficiencyType">
                             <xsd:annotation>
                               <xsd:documentation source="FieldText">Cooling Efficiency Type</xsd:documentation>
-                              <xsd:documentation source="CalculationsAndRules">If K05_ResidentialCoolingSystemType == NoCooling result = N/A stored in NotApplicableMessage; Else user selects from list:  EER2, EER2/SEER2, CEER</xsd:documentation>
+                              <xsd:documentation source="CalculationsAndRules">If K05_ResidentialCoolingSystemType == NoCooling result = N/A stored in NotApplicableMessage; Else user selects from list:  EER2, EER2/SEER2, EER, EER/SEER, SEER, CEER</xsd:documentation>
                             </xsd:annotation>
                             <xsd:simpleType>
                               <xsd:restriction base="hvac:EfficiencyType">
