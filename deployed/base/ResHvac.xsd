@@ -12412,6 +12412,7 @@
         <dtyp:displayterm value="DuctedMultiSplitHP">Multi-split HP-ducted</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessMultiSplitAC">Multi-Split AC-ductless</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessMultiSplitHP">Multi-Split HP-ductless</dtyp:displayterm>
+        <dtyp:displayterm value="DuctlessPkgHeatPump">Ductless packaged heat pump</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessSplitAC">Ductless mini-split AC</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessSplitHP">Ductless mini-split HP</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessVRF_AC">Ductless VRF Air Conditioner</dtyp:displayterm>
@@ -12460,6 +12461,7 @@
         <dtyp:CBECCresXMLterm value="DuctedMultiSplitHP"/>
         <dtyp:CBECCresXMLterm value="DuctlessMultiSplitAC"/>
         <dtyp:CBECCresXMLterm value="DuctlessMultiSplitHP"/>
+        <dtyp:CBECCresXMLterm value="DuctlessPkgHeatPump"/>
         <dtyp:CBECCresXMLterm value="DuctlessSplitAC">ductless split AC</dtyp:CBECCresXMLterm>
         <dtyp:CBECCresXMLterm value="DuctlessSplitHP">ductless split HP</dtyp:CBECCresXMLterm>
         <dtyp:CBECCresXMLterm value="DuctlessVRF_AC"/>
@@ -12509,6 +12511,7 @@
       <xsd:enumeration value="DuctedMultiSplitHP"/>
       <xsd:enumeration value="DuctlessMultiSplitAC"/>
       <xsd:enumeration value="DuctlessMultiSplitHP"/>
+      <xsd:enumeration value="DuctlessPkgHeatPump"/>
       <xsd:enumeration value="DuctlessSplitAC"/>
       <xsd:enumeration value="DuctlessSplitHP"/>
       <xsd:enumeration value="DuctlessVRF_AC"/>
@@ -12729,6 +12732,7 @@
         <dtyp:displayterm value="DuctedMultiSplitHP">Multi-split HP-ducted</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessMiniSplitHP">Ductless MiniSplit HP</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessMultiSplitHP">Multi-split HP-ductless</dtyp:displayterm>
+        <dtyp:displayterm value="DuctlessPkgHeatPump">Ductless packaged heat pump</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessSplitHP">Ductless mini-split HP</dtyp:displayterm>
         <dtyp:displayterm value="DuctlessVRF_HP">Ductless VRF Heat Pump</dtyp:displayterm>
         <dtyp:displayterm value="Electric">Electric</dtyp:displayterm>
@@ -12770,6 +12774,7 @@
         <dtyp:CBECCresXMLterm value="DuctedMultiSplitHP"/>
         <dtyp:CBECCresXMLterm value="DuctlessMiniSplitHP"/>
         <dtyp:CBECCresXMLterm value="DuctlessMultiSplitHP"/>
+        <dtyp:CBECCresXMLterm value="DuctlessPkgHeatPump"/>
         <dtyp:CBECCresXMLterm value="DuctlessSplitHP">ductless split HP</dtyp:CBECCresXMLterm>
         <dtyp:CBECCresXMLterm value="DuctlessVRF_HP">Ductless VRF Heat Pump</dtyp:CBECCresXMLterm>
         <dtyp:CBECCresXMLterm value="Electric"/>
@@ -12812,6 +12817,7 @@
       <xsd:enumeration value="DuctedMultiSplitHP"/>
       <xsd:enumeration value="DuctlessMiniSplitHP"/>
       <xsd:enumeration value="DuctlessMultiSplitHP"/>
+      <xsd:enumeration value="DuctlessPkgHeatPump"/>
       <xsd:enumeration value="DuctlessSplitHP"/>
       <xsd:enumeration value="DuctlessVRF_HP"/>
       <xsd:enumeration value="Electric"/>
