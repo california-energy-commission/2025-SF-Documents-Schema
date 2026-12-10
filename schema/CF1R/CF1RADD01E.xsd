@@ -439,14 +439,28 @@ AdditionLTE300ADU display term ADU Addition [d:lte/] 300 ft[d:sup]2[/d:sup],Addi
                                        <xsd:element name="D05_InsulationExteriorRValue" type="env:InsulationExteriorRValue" >
                                           <xsd:annotation>
                                              <xsd:documentation source="FieldText">R-value</xsd:documentation>
-                                             <xsd:documentation source="CalculationsAndRules">User input: DecimalNonnegative;  Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. If user enters R-value, it is stored in InsulationExteriorRValue; Else If user enters U-factor it is stored in InsulationExteriorUFactor</xsd:documentation>
+                                             <xsd:documentation source="CalculationsAndRules">If using R-value in this table, User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. </xsd:documentation>
                                           </xsd:annotation>
                                        </xsd:element>
+				       <xsd:element name="D05_NotApplicableMessage" type="comp:NotApplicableMessage">
+					<xsd:annotation>
+					   <xsd:documentation source="FieldText">R-value</xsd:documentation>
+                                           <xsd:documentation source="CalculationsAndRules">If using R-value in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. </xsd:documentation>
+                                        </xsd:annotation>
+                                       </xsd:element>
+                                    </xsd:choice>
+                                    <xsd:choice maxOccurs="1">
                                        <xsd:element name="D06_InsulationExteriorUFactor" type="env:InsulationExteriorUFactor" >
                                           <xsd:annotation>
                                              <xsd:documentation source="FieldText">U-factor</xsd:documentation>
-                                             <xsd:documentation source="CalculationsAndRules">User input: DecimalNonnegative;  Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. If user enters R-value, it is stored in InsulationExteriorRValue; Else If user enters U-factor it is stored in InsulationExteriorUFactor</xsd:documentation>
+                                             <xsd:documentation source="CalculationsAndRules">If using U-factor in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. </xsd:documentation>
                                           </xsd:annotation>
+                                       </xsd:element>
+				       <xsd:element name="D06_NotApplicableMessage" type="comp:NotApplicableMessage">
+					<xsd:annotation>
+					   <xsd:documentation source="FieldText">U-factor</xsd:documentation>
+                                           <xsd:documentation source="CalculationsAndRules">If using U-factor in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. </xsd:documentation>
+                                        </xsd:annotation>
                                        </xsd:element>
                                     </xsd:choice>
                                     <xsd:element name="D06After_SubHeadingForD07toD08" minOccurs="0">
@@ -459,14 +473,28 @@ AdditionLTE300ADU display term ADU Addition [d:lte/] 300 ft[d:sup]2[/d:sup],Addi
                                        <xsd:element name="D07_InsulationInteriorRValue" type="env:InsulationInteriorRValue" >
                                           <xsd:annotation>
                                              <xsd:documentation source="FieldText">R-value</xsd:documentation>
-                                             <xsd:documentation source="CalculationsAndRules">User input: DecimalNonnegative;  Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. If user enters R-value, it is stored in InsulationInteriorRValue; Else If user enters U-factor it is stored in InsulationInteriorUFactor</xsd:documentation>
+                                             <xsd:documentation source="CalculationsAndRules">If using R-value in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. </xsd:documentation>
                                           </xsd:annotation>
                                        </xsd:element>
+				       <xsd:element name="D07_NotApplicableMessage" type="comp:NotApplicableMessage">
+					<xsd:annotation>
+					   <xsd:documentation source="FieldText">R-value</xsd:documentation>
+                                           <xsd:documentation source="CalculationsAndRules">If using R-value in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. </xsd:documentation>
+                                        </xsd:annotation>
+                                       </xsd:element>
+                                    </xsd:choice>
+                                    <xsd:choice maxOccurs="1">
                                        <xsd:element name="D08_InsulationInteriorUFactor" type="env:InsulationInteriorUFactor" >
                                           <xsd:annotation>
                                              <xsd:documentation source="FieldText">U-factor</xsd:documentation>
-                                             <xsd:documentation source="CalculationsAndRules">User input: DecimalNonnegative;  Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. If user enters R-value, it is stored in InsulationInteriorRValue; Else If user enters U-factor it is stored in InsulationInteriorUFactor</xsd:documentation>
+                                             <xsd:documentation source="CalculationsAndRules">If using U-factor in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. </xsd:documentation>
                                           </xsd:annotation>
+                                       </xsd:element>
+				       <xsd:element name="D08_NotApplicableMessage" type="comp:NotApplicableMessage">
+					<xsd:annotation>
+					   <xsd:documentation source="FieldText">U-factor</xsd:documentation>
+                                           <xsd:documentation source="CalculationsAndRules">If using U-factor in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. </xsd:documentation>
+                                        </xsd:annotation>
                                        </xsd:element>
                                     </xsd:choice>
                                     <xsd:element name="D08After_HeadingD09toD12" minOccurs="0">
@@ -485,14 +513,28 @@ AdditionLTE300ADU display term ADU Addition [d:lte/] 300 ft[d:sup]2[/d:sup],Addi
                                        <xsd:element name="D09_InsulationExteriorRValueMinimum" type="env:InsulationExteriorRValueMinimum" >
                                           <xsd:annotation>
                                              <xsd:documentation source="FieldText">R-value</xsd:documentation>
-                                             <xsd:documentation source="CalculationsAndRules">User input: DecimalNonnegative; Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table.   If user  enters R-value, it is stored in InsulationExteriorRValueMinimum; Else If user enters U-factor it is stored in InsulationExteriorUFactorLimit</xsd:documentation>
+                                             <xsd:documentation source="CalculationsAndRules">If using R-value in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. </xsd:documentation>
                                           </xsd:annotation>
                                        </xsd:element>
+				       <xsd:element name="D09_NotApplicableMessage" type="comp:NotApplicableMessage">
+					<xsd:annotation>
+					   <xsd:documentation source="FieldText">R-value</xsd:documentation>
+                                           <xsd:documentation source="CalculationsAndRules">If using R-value in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. </xsd:documentation>
+                                        </xsd:annotation>
+                                       </xsd:element>
+                                    </xsd:choice>
+                                    <xsd:choice maxOccurs="1">
                                        <xsd:element name="D10_InsulationExteriorUFactorLimit" type="env:InsulationExteriorUFactorLimit" >
                                           <xsd:annotation>
                                              <xsd:documentation source="FieldText">U-factor</xsd:documentation>
-                                             <xsd:documentation source="CalculationsAndRules">User input: DecimalNonnegative; Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table.   If user  enters R-value, it is stored in InsulationExteriorRValueMinimum; Else If user enters U-factor it is stored in InsulationExteriorUFactorLimit</xsd:documentation>
+                                             <xsd:documentation source="CalculationsAndRules">If using U-factor in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table.  </xsd:documentation>
                                           </xsd:annotation>
+                                       </xsd:element>
+				       <xsd:element name="D10_NotApplicableMessage" type="comp:NotApplicableMessage">
+					<xsd:annotation>
+					   <xsd:documentation source="FieldText">U-factor</xsd:documentation>
+                                           <xsd:documentation source="CalculationsAndRules">If using U-factor in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. </xsd:documentation>
+                                        </xsd:annotation>
                                        </xsd:element>
                                     </xsd:choice>
                                     <xsd:element name="D10After_SubHeadingForD11ToD12" minOccurs="0">
@@ -505,14 +547,28 @@ AdditionLTE300ADU display term ADU Addition [d:lte/] 300 ft[d:sup]2[/d:sup],Addi
                                        <xsd:element name="D11_InsulationInteriorRValueMinimum" type="env:InsulationInteriorRValueMinimum" >
                                           <xsd:annotation>
                                              <xsd:documentation source="FieldText">R-value</xsd:documentation>
-                                             <xsd:documentation source="CalculationsAndRules">User input: DecimalNonnegative; Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table.   If user  enters R-value, it is stored in InsulationInteriorRValueMinimum; Else If user enters U-factor it is stored in InsulationInteriorUFactorLimit</xsd:documentation>
+                                             <xsd:documentation source="CalculationsAndRules">If using R-value in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. </xsd:documentation>
                                           </xsd:annotation>
                                        </xsd:element>
+				       <xsd:element name="D11_NotApplicableMessage" type="comp:NotApplicableMessage">
+					<xsd:annotation>
+					   <xsd:documentation source="FieldText">R-value</xsd:documentation>
+                                           <xsd:documentation source="CalculationsAndRules">If using R-value in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. </xsd:documentation>
+                                        </xsd:annotation>
+                                       </xsd:element>
+                                    </xsd:choice>
+                                    <xsd:choice maxOccurs="1">
                                        <xsd:element name="D12_InsulationInteriorUFactorLimit" type="env:InsulationInteriorUFactorLimit" >
                                           <xsd:annotation>
                                              <xsd:documentation source="FieldText">U-factor</xsd:documentation>
-                                             <xsd:documentation source="CalculationsAndRules">User input: DecimalNonnegative; Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table.   If user  enters R-value, it is stored in InsulationInteriorRValueMinimum; Else If user enters U-factor it is stored in InsulationInteriorUFactorLimit</xsd:documentation>
+                                             <xsd:documentation source="CalculationsAndRules">If using U-factor in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. Note: Either R-value or U-factor is required, not both. The same descriptor (R-value or U-factor) should be used throughout this table. </xsd:documentation>
                                           </xsd:annotation>
+                                       </xsd:element>
+				       <xsd:element name="D12_NotApplicableMessage" type="comp:NotApplicableMessage">
+					<xsd:annotation>
+					   <xsd:documentation source="FieldText">U-factor</xsd:documentation>
+                                           <xsd:documentation source="CalculationsAndRules">If using U-factor in this table User input: DecimalNonnegative; Else result = N/A stored in NotApplicableMessage. </xsd:documentation>
+                                        </xsd:annotation>
                                        </xsd:element>
                                     </xsd:choice>
                                  </xsd:sequence>
