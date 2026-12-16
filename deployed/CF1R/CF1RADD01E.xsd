@@ -1810,7 +1810,7 @@ user selects from list: Conditioned Or Garage; Else result = N/A stored in NotAp
                         <xsd:element name="Fan02_VentilationSystemType">
                           <xsd:annotation>
                             <xsd:documentation source="FieldText">IAQ Type</xsd:documentation>
-                            <xsd:documentation source="CalculationsAndRules">User selects from list: SupplyVent display term Supply, Balanced display term Balanced, BalancedERV display term Balanced ERV, BalancedHRV display term Balanced HRV, CentralFanIntegrated display term Central Fan Integrated (CFI), SupplyCentralVent display term Central Ventilation System - Supply, BalancedCentralVent display term Central Ventilation System - Balanced</xsd:documentation>
+                            <xsd:documentation source="CalculationsAndRules">User selects from list: SupplyVent display term Supply, ExhaustVent displayterm Exhaust, Balanced display term Balanced, BalancedERV display term Balanced ERV, BalancedHRV display term Balanced HRV, CentralFanIntegrated display term Central Fan Integrated (CFI), SupplyCentralVent display term Central Ventilation System - Supply, ExhaustCentralVent display term Central Ventilation System - Exhaust, BalancedCentralVent display term Central Ventilation System - Balanced</xsd:documentation>
                           </xsd:annotation>
                           <xsd:simpleType>
                             <xsd:restriction base="hvac:VentilationSystemType">
@@ -1819,6 +1819,8 @@ user selects from list: Conditioned Or Garage; Else result = N/A stored in NotAp
                               <xsd:enumeration value="BalancedERV"/>
                               <xsd:enumeration value="BalancedHRV"/>
                               <xsd:enumeration value="CentralFanIntegrated"/>
+                              <xsd:enumeration value="ExhaustVent"/>
+                              <xsd:enumeration value="ExhaustCentralVent"/>
                               <xsd:enumeration value="SupplyCentralVent"/>
                               <xsd:enumeration value="SupplyVent"/>
                             </xsd:restriction>
