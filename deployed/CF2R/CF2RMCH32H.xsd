@@ -155,7 +155,7 @@ End If</xsd:documentation>
       <xsd:element name="Section_B" minOccurs="0" maxOccurs="1">
         <xsd:annotation>
           <xsd:documentation source="FieldText">Local Mechanical Exhaust System  (Section 150.0(o)1G) - Fan selection and duct design criteria for compliance</xsd:documentation>
-          <xsd:documentation source="CalculationsAndRules">This section consists entirely of static text reproducing 2025 T24 Standards Table 150.0-E, Table 150.0-F, Table 150.0-G and Table 150.0-H</xsd:documentation>
+          <xsd:documentation source="CalculationsAndRules">This section consists entirely of static text reproducing 2025 T24 Standards Table 150.0-E, Table 150.0-F, Table 150.0-G and Table 150.0-H which can be found in this file, 2025 CF2RMCH32Table150.0_HTML stored in the same GitHub schema folder as this report schema</xsd:documentation>
           <xsd:documentation source="MinOccurs">If this section doesn't apply, display only the section FieldText and the statement 'This section does not apply to this project.'</xsd:documentation>
         </xsd:annotation>
         <xsd:complexType>
@@ -169,7 +169,7 @@ End If</xsd:documentation>
             <xsd:element name="B_Table150E" minOccurs="0">
               <xsd:annotation>
                 <xsd:documentation source="FieldText">Table 150.0-E  Demand-Controlled Local Ventialtion Exhaust Aiflow Rates and Capture Efficiency</xsd:documentation>
-                <xsd:documentation source="CalculationsAndRules">Insert in report Table 150.0-E from 2025 T24 Standards as shown in the layout doc</xsd:documentation>
+                <xsd:documentation source="CalculationsAndRules">Insert in report Table 150.0-E from 2025 T24 Standards contained in the file, 2025 CF2RMCH32Table150.0_HTML.htm which is stored in the same GitHub schema folder as this report schema</xsd:documentation>
                 <xsd:appinfo source="filenameterm">
                   <dtyp:filenameterm>2019Mch32Table5.html</dtyp:filenameterm>
                 </xsd:appinfo>
@@ -178,7 +178,7 @@ End If</xsd:documentation>
             <xsd:element name="B_Table150F" minOccurs="0">
               <xsd:annotation>
                 <xsd:documentation source="FieldText">Table 150.0-F  Continuous Local Ventialtion Exhaust Aiflow Rates</xsd:documentation>
-                <xsd:documentation source="CalculationsAndRules">Insert in report Table 150.0-F from 2025 T24 Standards as shown in the layout doc</xsd:documentation>
+                <xsd:documentation source="CalculationsAndRules">Insert in report Table 150.0-F from 2025 T24 Standards contained in the file, 2025 CF2RMCH32Table150.0_HTML.htm which is stored in the same GitHub schema folder as this report schema</xsd:documentation>
                 <xsd:appinfo source="filenameterm">
                   <dtyp:filenameterm>2019Mch32Table5.html</dtyp:filenameterm>
                 </xsd:appinfo>
@@ -187,7 +187,7 @@ End If</xsd:documentation>
             <xsd:element name="B_Table150G" minOccurs="0">
               <xsd:annotation>
                 <xsd:documentation source="FieldText">Table 150.0-G  Kitchen Range Hood Aiflow Rates (cfm) and ASTM E3087 Capture Efficiency(CE) Ratings According to Dwelling Unit Floor Area and Kitchen Range Fuel Type</xsd:documentation>
-                <xsd:documentation source="CalculationsAndRules">Insert in report Table 150.0-G from 2022 T25 Standards as shown in the layout doc</xsd:documentation>
+                <xsd:documentation source="CalculationsAndRules">Insert in report Table 150.0-G from 2022 T25 Standards contained in the file, 2025 CF2RMCH32Table150.0_HTML.htm which is stored in the same GitHub schema folder as this report schema</xsd:documentation>
                 <xsd:appinfo source="filenameterm">
                   <dtyp:filenameterm>2019Mch32Table5.html</dtyp:filenameterm>
                 </xsd:appinfo>
@@ -196,7 +196,7 @@ End If</xsd:documentation>
             <xsd:element name="B_Table150H" minOccurs="0">
               <xsd:annotation>
                 <xsd:documentation source="FieldText">Table 150.0-H  Prescriptive Ventilation System Duct Sizing</xsd:documentation>
-                <xsd:documentation source="CalculationsAndRules">Insert in report Table 150.0-H from 2025 T24 Standards as shown in the layout doc</xsd:documentation>
+                <xsd:documentation source="CalculationsAndRules">Insert in report Table 150.0-H from 2025 T24 Standards contained in the file, 2025 CF2RMCH32Table150.0_HTML.htm which is stored in the same GitHub schema folder as this report schema</xsd:documentation>
                 <xsd:appinfo source="filenameterm">
                   <dtyp:filenameterm>2019Mch32Table5.html</dtyp:filenameterm>
                 </xsd:appinfo>
